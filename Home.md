@@ -13,7 +13,6 @@ AlphaListing provides an A-to-Z index for WordPress sites, delivering a Rolodex-
 - [Gutenberg block usage](Gutenberg-Block)
 - [Shortcode references](Shortcode-References)
 - [PHP usage](PHP-Usage)
-- [Display and layout details](Display-and-Layout)
 - [Templates and theming](Templates-and-Theming)
 - [Frequently asked questions](FAQ)
 
