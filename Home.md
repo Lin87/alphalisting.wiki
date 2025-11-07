@@ -14,6 +14,6 @@ AlphaListing provides an A-to-Z index for WordPress sites, delivering a Rolodex-
 - [Shortcode references](Shortcode-References)
 - [PHP usage](PHP-Usage)
 - [Templates and theming](Templates-and-Theming)
-- [Frequently asked questions](FAQ)
+- [Frequently asked questions](FAQs)
 
 _AlphaListing is based on the original **A-Z Listing** by Lucy (formerly Dani) Llewellyn. Custom templates written for the original plugin may require updates. For the most recent example template, review the [sample template](https://raw.githubusercontent.com/Lin87/alphalisting/refs/heads/main/templates/a-z-listing.example.php)._
