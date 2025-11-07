@@ -1,4 +1,4 @@
-# AlphaListing
+# Overview
 AlphaListing provides an A-to-Z index for WordPress sites, delivering a Rolodex-style directory of posts, pages, or taxonomy terms. It ships with a Gutenberg block, shortcode, and widget so you can surface alphabetical navigation anywhere on your site without custom code.
 
 ## Key features
