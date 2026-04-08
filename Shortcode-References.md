@@ -65,6 +65,7 @@ Fine-tune the shortcode with the following attributes. Unless otherwise noted, e
 - **`group-numbers`**: Accepts `true`, `yes`, `on`, or `1` to collect all items that start with a numeral into a single section. Defaults to `false`.
 - **`symbols-first`**: Accepts `true`, `yes`, `on`, or `1` to move the symbol bucket ahead of the alphabet. Defaults to `false`.
 - **`alphabet`**: Override the alphabet used for headings. Provide a comma-separated list where the first character in each group becomes the heading. When omitted, AlphaListing uses a locale-aware default or a translation from [GlotPress](https://translate.wordpress.org/projects/wp-plugins/alphalisting).
+- **`back-to-top`**: Accepts `true` or `false` to display/hide the "back to top" links.
 
 ### Post listing options
 - **`post-type`**: Comma-separated list of post-type slugs to include. Defaults to `page`.
