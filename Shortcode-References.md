@@ -73,6 +73,7 @@ Fine-tune the shortcode with the following attributes. Unless otherwise noted, e
 - **`exclude-posts`**: Comma-separated list of post IDs to hide. Defaults to unset.
 - **`taxonomy`**: When filtering posts by terms, provide the taxonomy slug here. Defaults to unset.
 - **`terms`**: When filtering posts, provide the term slugs. Requires the `taxonomy` attribute and accepts a comma-separated list. Defaults to unset.
+- **`group-by`**: Accepts `last-word` to enable grouping and sorting by the last word of each post title.
 
 ### Term listing options
 - **`taxonomy`**: Comma-separated list of taxonomy slugs to display. Defaults to unset.
