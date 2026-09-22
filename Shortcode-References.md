@@ -101,6 +101,7 @@ Used when `display="posts"` (the default).
 - **`terms`**: When filtering posts, provide the term slugs or IDs. Requires the `taxonomy` attribute and accepts a comma-separated list. Prefix a slug with `!` to exclude that term instead. Defaults to unset.
 - **`exclude-terms`**: Comma-separated list of term IDs whose posts should be hidden. Uses the taxonomy given in `taxonomy`, or `category` when that is unset. Defaults to unset.
 - **`group-by`**: Accepts `last-word` to group and sort posts by the last word of each post title. Any other value leaves the default title ordering in place.
+- **`ignore-articles`**: Accepts `en`, `es`, `fr`, or `it` to sort posts by the first word after a leading article. The full title is still displayed. Defaults to unset.
 
 ### Term listing options
 Used when `display="terms"`.
